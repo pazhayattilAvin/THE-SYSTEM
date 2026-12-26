@@ -1,1 +1,7 @@
-const CACHE='ascension-2027-journey';self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./app.js','./manifest.json','./icon.png']))));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).pathname.startsWith('/api/'))return;e.respondWith(fetch(e.request).catch(()=>caches.open(CACHE).then(c=>c.match(e.request))))});
+// Retire the previous offline shell so it cannot restore the old dashboard.
+self.addEventListener('install',()=>self.skipWaiting());
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ for(const key of await caches.keys())if(key.startsWith('ascension-'))await caches.delete(key);
+ await self.clients.claim();
+ await self.registration.unregister();
+})()));

@@ -19,10 +19,12 @@ These captures show the local web app with a fresh browser profile.
 3. Use **Analytics** to review activity. **Finance** tracks income and expenses.
 4. Use **Focus** for timed sessions and **Calendar** for date-specific notes.
 
-## Run the interface
+## Accounts and privacy
 
-From the main branch, run `python -m http.server 8000` and open [localhost:8000](http://localhost:8000). The page loads [app.js](app.js) directly.
+Choose **Sign up** to create a local account. Each site and browser has its own accounts. Records are encrypted in local storage using AES-GCM with a password-derived key. There is no cloud sync, password recovery or automatic backup. Clearing site data, switching browsers or losing the password can make entries unavailable. Log out on shared devices.
 
-## Data and mentor access
+The reserved owner account uses server verification. The first successful owner login on the original browser migrates that app’s earlier records into its encrypted local account. Other users start with an empty profile. Local accounts cannot access the owner's AI service.
 
-The app saves records in browser local storage. Clearing site data removes them. A static server can display the interface, but AI replies require a backend at `/api/mentor`. The request includes the question, selected role and a summary of app data. Use sample entries when demonstrating the app.
+## Run locally
+
+Use Node.js 22 or newer. Run `node server.mjs` and open [127.0.0.1:3000](http://127.0.0.1:3000). Local sign-up works without external services. Configure `APP_PASSWORD` and optionally `GROQ_API_KEY` through your host’s secret settings. Update the allowed origins in `server.mjs` for other hosts. The owner-only mentor sends questions, the selected role and a summary to the AI provider.

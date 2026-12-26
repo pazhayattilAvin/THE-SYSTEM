@@ -1,2 +1,155 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#080d20"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><title>THE SYSTEM</title><style>
-*{box-sizing:border-box}body{margin:0;background:#050817;color:#d6eaff;font:16px system-ui}header,main,nav{max-width:650px;margin:auto}header{padding:30px 20px 20px;text-align:center;background:radial-gradient(ellipse at top,#30266b,transparent)}h1{letter-spacing:7px;text-shadow:0 0 24px #758aff;margin:8px}small{color:#9aafd2;letter-spacing:1px}main{padding:14px 14px 110px}section{background:linear-gradient(135deg,#111d38,#090f22);border:1px solid #395b96;border-radius:12px;padding:17px;margin-bottom:14px}h2{font-size:13px;letter-spacing:2px;color:#a6bfff;margin:0 0 15px}h3{margin:8px 0}p{line-height:1.6}button,input,select,textarea{font:inherit;color:inherit;background:#111e38;border:1px solid #49649a;border-radius:8px;padding:12px}button{cursor:pointer}button:active,button.on{background:#34478b}input:not([type=checkbox]),select,textarea{width:100%;margin:6px 0}input[type=checkbox]{accent-color:#8a9fff;width:22px;height:22px}nav{position:fixed;bottom:0;left:0;right:0;background:#0b1227;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #40578c}nav button{font-size:11px;padding:10px 2px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.big{font-size:38px;font-weight:700}.bar{height:8px;background:#23314e;border-radius:9px;overflow:hidden;margin:12px 0}.fill{height:100%;background:linear-gradient(90deg,#8665ff,#60dfff)}.quest{display:flex;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid #263956}.quest span{flex:1}.muted{color:#a1b0cc;font-size:13px}.chart{display:flex;align-items:end;gap:8px;height:140px}.col{flex:1;text-align:center;font-size:11px}.col i{display:block;background:linear-gradient(#8c83ff,#354c91);border-radius:5px 5px 0 0}.message{white-space:pre-wrap;border-left:3px solid #9386ff;padding-left:12px}.rank{font-size:35px;border:1px solid #998bff;padding:8px 20px;color:#c7baff}label{display:block;margin-top:8px}#toast{color:#b9c9ff;min-height:20px;text-align:center} .attribute-grid{display:flex;flex-direction:column}.attribute-card{display:grid;grid-template-columns:46px minmax(0,1fr) 48px;gap:12px;align-items:center;text-align:left;width:100%;padding:17px 0;border:0;border-bottom:1px solid #29343f;border-radius:0;background:transparent;box-shadow:none}.attribute-card:active{background:#18232e}.attribute-card .code{font:600 12px ui-monospace,monospace;letter-spacing:1px;color:#8297a8}.attribute-card .value{font:600 30px ui-monospace,monospace;text-align:right;color:#e5edf2}.attribute-card .name{font-size:14px;font-weight:600;letter-spacing:.4px;color:#d4dee5}.attribute-card .bar{height:3px;margin:8px 0 5px;border-radius:0;background:#29343f}.attribute-card .fill{background:#80a9bd}.attribute-card small{font:10px ui-monospace,monospace;color:#8d9da9}.attribute-card.finance .code,.attribute-card.finance .value{color:#c1b18d}.attribute-card.finance .fill{background:#c1b18d}.attribute-note{font-size:11px;color:#8d9da9;line-height:1.6}.attribute-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;color:#8297a8;font:10px ui-monospace,monospace;letter-spacing:1px}section:has(.attribute-grid){background:#10171e;border:1px solid #35434e;border-radius:3px}section:has(.attribute-grid) h2{color:#d4dee5;letter-spacing:2px}.division-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.division-tabs button{font-size:11px;padding:12px 4px;border-radius:3px}.division-tabs button.on{background:#293c4b;border-color:#8297a8}.analytics-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.analytics-menu button{text-align:left;min-height:44px;font-size:12px;border-radius:3px}.analytics-menu button.on{background:#293c4b;border-color:#8297a8}.todo-row{padding:14px 0;border-bottom:1px solid #35434e}.todo-row label{display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}.todo-row input[type=checkbox]{width:20px;flex:none;margin:0}.todo-row small{display:block;margin:8px 0}.todo-row button{font-size:11px}.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:16px 0;text-align:center}.cal-grid small{font-size:9px}.cal-day{display:grid;place-items:center;min-height:36px;border:1px solid #29343e;border-radius:3px;font-variant-numeric:tabular-nums}.cal-day.past{text-decoration:line-through;color:#82909a;background:#151c23}.cal-day.current{border:2px solid #91a8bb;background:#293c4b;font-weight:bold}.cal-day{padding:3px 1px;min-width:0;gap:2px}.cal-day.past{text-decoration:none}.cal-day.past>span:first-child{text-decoration:line-through}.cal-day.selected{box-shadow:inset 0 0 0 1px #c1b18d}.event-dots,.event-legend{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}.event-dots i,.event-legend i{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:3px}.event-legend{gap:8px;font-size:10px}.event-entry{border-left:3px solid;padding:8px;margin:8px 0;background:#151e26;overflow-wrap:anywhere}.event-entry b{display:block}.event-entry p{white-space:pre-wrap}</style><header><small>◇ PLAYER AUTHENTICATED ◇</small><h1>THE SYSTEM</h1><small>ASCENSION PROTOCOL / V5.8</small></header><main id="main"></main><nav id="nav"></nav><script src="app.js"></script></html>
+*{box-sizing:border-box}body{margin:0;background:#050817;color:#d6eaff;font:16px system-ui}header,main,nav{max-width:650px;margin:auto}header{padding:30px 20px 20px;text-align:center;background:radial-gradient(ellipse at top,#30266b,transparent)}h1{letter-spacing:7px;text-shadow:0 0 24px #758aff;margin:8px}small{color:#9aafd2;letter-spacing:1px}main{padding:14px 14px 110px}section{background:linear-gradient(135deg,#111d38,#090f22);border:1px solid #395b96;border-radius:12px;padding:17px;margin-bottom:14px}h2{font-size:13px;letter-spacing:2px;color:#a6bfff;margin:0 0 15px}h3{margin:8px 0}p{line-height:1.6}button,input,select,textarea{font:inherit;color:inherit;background:#111e38;border:1px solid #49649a;border-radius:8px;padding:12px}button{cursor:pointer}button:active,button.on{background:#34478b}input:not([type=checkbox]),select,textarea{width:100%;margin:6px 0}input[type=checkbox]{accent-color:#8a9fff;width:22px;height:22px}nav{position:fixed;bottom:0;left:0;right:0;background:#0b1227;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #40578c}nav button{font-size:11px;padding:10px 2px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.big{font-size:38px;font-weight:700}.bar{height:8px;background:#23314e;border-radius:9px;overflow:hidden;margin:12px 0}.fill{height:100%;background:linear-gradient(90deg,#8665ff,#60dfff)}.quest{display:flex;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid #263956}.quest span{flex:1}.muted{color:#a1b0cc;font-size:13px}.chart{display:flex;align-items:end;gap:8px;height:140px}.col{flex:1;text-align:center;font-size:11px}.col i{display:block;background:linear-gradient(#8c83ff,#354c91);border-radius:5px 5px 0 0}.message{white-space:pre-wrap;border-left:3px solid #9386ff;padding-left:12px}.rank{font-size:35px;border:1px solid #998bff;padding:8px 20px;color:#c7baff}label{display:block;margin-top:8px}#toast{color:#b9c9ff;min-height:20px;text-align:center} .attribute-grid{display:flex;flex-direction:column}.attribute-card{display:grid;grid-template-columns:46px minmax(0,1fr) 48px;gap:12px;align-items:center;text-align:left;width:100%;padding:17px 0;border:0;border-bottom:1px solid #29343f;border-radius:0;background:transparent;box-shadow:none}.attribute-card:active{background:#18232e}.attribute-card .code{font:600 12px ui-monospace,monospace;letter-spacing:1px;color:#8297a8}.attribute-card .value{font:600 30px ui-monospace,monospace;text-align:right;color:#e5edf2}.attribute-card .name{font-size:14px;font-weight:600;letter-spacing:.4px;color:#d4dee5}.attribute-card .bar{height:3px;margin:8px 0 5px;border-radius:0;background:#29343f}.attribute-card .fill{background:#80a9bd}.attribute-card small{font:10px ui-monospace,monospace;color:#8d9da9}.attribute-card.finance .code,.attribute-card.finance .value{color:#c1b18d}.attribute-card.finance .fill{background:#c1b18d}.attribute-note{font-size:11px;color:#8d9da9;line-height:1.6}.attribute-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;color:#8297a8;font:10px ui-monospace,monospace;letter-spacing:1px}section:has(.attribute-grid){background:#10171e;border:1px solid #35434e;border-radius:3px}section:has(.attribute-grid) h2{color:#d4dee5;letter-spacing:2px}.division-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.division-tabs button{font-size:11px;padding:12px 4px;border-radius:3px}.division-tabs button.on{background:#293c4b;border-color:#8297a8}.analytics-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.analytics-menu button{text-align:left;min-height:44px;font-size:12px;border-radius:3px}.analytics-menu button.on{background:#293c4b;border-color:#8297a8}.todo-row{padding:14px 0;border-bottom:1px solid #35434e}.todo-row label{display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}.todo-row input[type=checkbox]{width:20px;flex:none;margin:0}.todo-row small{display:block;margin:8px 0}.todo-row button{font-size:11px}.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:16px 0;text-align:center}.cal-grid small{font-size:9px}.cal-day{display:grid;place-items:center;min-height:36px;border:1px solid #29343e;border-radius:3px;font-variant-numeric:tabular-nums}.cal-day.past{text-decoration:line-through;color:#82909a;background:#151c23}.cal-day.current{border:2px solid #91a8bb;background:#293c4b;font-weight:bold}.cal-day{padding:3px 1px;min-width:0;gap:2px}.cal-day.past{text-decoration:none}.cal-day.past>span:first-child{text-decoration:line-through}.cal-day.selected{box-shadow:inset 0 0 0 1px #c1b18d}.event-dots,.event-legend{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}.event-dots i,.event-legend i{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:3px}.event-legend{gap:8px;font-size:10px}.event-entry{border-left:3px solid;padding:8px;margin:8px 0;background:#151e26;overflow-wrap:anywhere}.event-entry b{display:block}.event-entry p{white-space:pre-wrap}</style></head><body><style>
+#access,#account{--accent:#88d5ff;--base:#080e20;--panel:#0d172f;--line:#2a3b58;--muted:#a3b4ce;--ink:#eef7ff;--btn:#0b1932;--warning:#ffb3ac;color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+#access.day,#account.day{--accent:#087558;--base:#f6f6ed;--panel:#fffefb;--line:#d9e1d8;--muted:#51675f;--ink:#193e36;--btn:white;--warning:#ad402f}
+#access *{box-sizing:border-box}
+#access{background:radial-gradient(ellipse at 20% 48%,color-mix(in srgb,var(--accent) 10%,var(--base)),var(--base) 68%);min-height:100vh;min-height:100svh;display:grid;align-content:center;justify-items:center;padding:30px 18px}
+#access .shell{max-width:922px;width:100%;display:grid;grid-template-columns:1fr 1.09fr;background:var(--panel);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 28px 80px #00192c15}
+#access .brand{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;gap:40px;overflow:hidden;padding:42px 36px;color:#dff5ff;background:linear-gradient(150deg,#152851,#080f22)}
+#access.day .brand{background:linear-gradient(145deg,#145b49,#073b33);color:#fffbee}
+#access .brand b{font-size:22px;letter-spacing:.14em}
+#access.day .brand b{font:700 32px Georgia,serif;letter-spacing:-1px}
+#access svg{width:115%;align-self:center;max-width:360px;overflow:visible}
+#access .brand p{font:500 23px/1.35 system-ui;margin:0;max-width:300px;letter-spacing:-.6px}
+#access form{padding:44px clamp(24px,4vw,52px);margin:auto 0;min-width:0}
+#access h1{font:650 32px/1.2 system-ui;text-align:left;letter-spacing:-1px;margin:0 0 8px;color:var(--ink);text-shadow:none}
+#access.day h1{font:600 36px/1.18 Georgia,serif}
+#access p{margin:0;color:var(--muted);font-size:14px}
+#access .brand p{color:inherit}
+#access label{font:600 14px system-ui;display:block;margin:21px 0 0;color:var(--ink)}
+#access input{display:block;width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--base);color:var(--ink);font:16px system-ui;margin:7px 0 0}
+#access input:focus{outline:2px solid var(--accent);outline-offset:1px}
+#access .pw{position:relative}
+#access .pw input{padding-right:72px}
+#access button,#account button{cursor:pointer;font:600 14px system-ui;text-align:center;min-height:36px;border:0;color:var(--accent);background:none;padding:0 10px;width:auto;margin:0;box-shadow:none}
+#access .pw button{position:absolute;top:0;right:3px;height:100%}
+#access #submit{border-radius:10px;color:var(--btn);background:var(--accent);width:100%;min-height:48px;margin:22px 0 14px;font-size:16px;display:block}
+#access #submit:disabled{opacity:.6}
+#access a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#access .switch{text-align:center}
+#access .privacy{border-top:1px solid var(--line);padding-top:16px;margin-top:22px;font-size:13px}
+#access [role=alert]{color:var(--warning);margin-top:10px}
+#access [hidden]{display:none}
+#account{background:var(--panel);display:flex;justify-content:flex-end;gap:12px;padding:5px 4vw;align-items:center;font-size:13px;border-bottom:1px solid var(--line)}
+#account button{border:1px solid var(--line);border-radius:9px}
+@media(max-width:700px){#access{padding:14px}#access .shell{display:block;max-width:440px}#access .brand{padding:22px 24px;gap:0}#access .brand p{display:none}#access svg{width:118px;position:absolute;right:2px;top:-20px}#access form{padding:28px 24px}#access .brand b{font-size:17px}}
+</style>
+<section id="access" class="system">
+<div class="shell">
+<div class="brand"><b>THE SYSTEM</b><svg aria-hidden="true" viewBox="0 0 300 300" fill="none"><circle cx="150" cy="150" r="115" stroke="#80cdff" stroke-dasharray="61 12" opacity="0.2"/><circle cx="150" cy="150" r="123" stroke="#80cdff" stroke-dasharray="3 6" opacity="0.3"/><circle cx="150" cy="150" r="131" stroke="#80cdff" stroke-dasharray="61 12" opacity="0.4"/><circle cx="150" cy="150" r="139" stroke="#80cdff" stroke-dasharray="3 6" opacity="0.5"/><circle cx="150" cy="150" r="147" stroke="#80cdff" stroke-dasharray="61 12" opacity="0.6"/><path d="M150 43 243 97V203L150 257 57 203V97Z" transform="rotate(0.0 150 150)" stroke="#82caff" opacity=".4"/><path d="M150 43 243 97V203L150 257 57 203V97Z" transform="rotate(7.5 150 150)" stroke="#82caff" opacity=".4"/><path d="M150 43 243 97V203L150 257 57 203V97Z" transform="rotate(15.0 150 150)" stroke="#82caff" opacity=".4"/><path d="M150 43 243 97V203L150 257 57 203V97Z" transform="rotate(22.5 150 150)" stroke="#82caff" opacity=".4"/><path d="M150 43 243 97V203L150 257 57 203V97Z" transform="rotate(30.0 150 150)" stroke="#82caff" opacity=".4"/><path d="M150 43 243 97V203L150 257 57 203V97Z" transform="rotate(37.5 150 150)" stroke="#82caff" opacity=".4"/><path d="M150 43 243 97V203L150 257 57 203V97Z" transform="rotate(45.0 150 150)" stroke="#82caff" opacity=".4"/><path d="M150 43 243 97V203L150 257 57 203V97Z" transform="rotate(52.5 150 150)" stroke="#82caff" opacity=".4"/><path d="M150 73L198 154 150 227 102 154Z" stroke="#92f6ff" stroke-width="2"/><path d="M150 73 198 154 150 134Z" fill="#b3faff"/><path d="M150 73 102 154 150 134Z" fill="#4da1ff"/><path d="M150 227 102 154 150 141Z" fill="#296ad8"/><path d="M150 227 198 154 150 141Z" fill="#79c6ff"/></svg><p>Your quests, training and progress in one place.</p></div>
+<form id="credentials">
+<h1 id="heading">Welcome back</h1>
+<p id="intro"></p>
+<label for="username">Username</label>
+<input id="username" required maxlength="32" spellcheck="false" autocapitalize="none" autocomplete="username">
+<label for="password">Password</label>
+<div class="pw"><input id="password" type="password" required maxlength="1024" autocomplete="current-password"><button type="button" id="reveal">Show</button></div>
+<div id="repeat" hidden><label for="confirm">Confirm password</label><input id="confirm" type="password" maxlength="1024" autocomplete="new-password"></div>
+<p role="alert" id="message"></p>
+<button type="submit" id="submit">Log in</button>
+<p class="switch"><span id="prompt"></span> <a id="mode" href="#signup">Sign up</a></p>
+<p class="privacy">New accounts and entries stay in this browser on this device, separately for each app. Clearing site data removes them. There’s no password reset.</p>
+</form></div></section>
+<template id="workspace"><header><small>◇ PLAYER AUTHENTICATED ◇</small><h1>THE SYSTEM</h1><small>ASCENSION PROTOCOL / V5.8</small></header><main id="main"></main><nav id="nav"></nav></template><script src="app.js"></script><script>
+(()=>{
+'use strict';
+const el=id=>document.getElementById(id), form=el('credentials'), pass=el('password'),confirm=el('confirm'),msg=el('message'),submit=el('submit');
+const legacy='ascension4',api='',owner='player';
+let signup=false,pending=false;
+function change(){
+ if(pending)return;
+ signup=location.hash==='#signup';
+ el('heading').textContent=signup?'Create account':'Welcome back';
+ el('intro').textContent=signup?'Choose a username and a password of at least 12 characters.':'Log in to THE SYSTEM.';
+ el('prompt').textContent=signup?'Already have an account?':'New here?';
+ el('mode').textContent=signup?'Log in':'Sign up';
+ el('mode').href=signup?'#login':'#signup';
+ submit.textContent=signup?'Create account':'Log in';
+ confirm.required=signup;el('repeat').hidden=!signup;pass.autocomplete=signup?'new-password':'current-password';
+ pass.type=confirm.type='password';el('reveal').textContent='Show';pass.value=confirm.value=msg.textContent='';
+}
+change();window.addEventListener('hashchange',change);
+el('reveal').onclick=()=>{pass.type=confirm.type=pass.type==='password'?'text':'password';el('reveal').textContent=pass.type==='password'?'Show':'Hide'};
+const enc=new TextEncoder(),dec=new TextDecoder();
+const bytes=n=>crypto.getRandomValues(new Uint8Array(n));
+function encode(buf){let s='',a=new Uint8Array(buf);for(let j=0;j<a.length;j+=8192)s+=String.fromCharCode(...a.subarray(j,j+8192));return btoa(s)}
+const decode=s=>Uint8Array.from(atob(s),v=>v.charCodeAt(0));
+async function derive(password,salt){
+ const raw=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt:decode(salt),iterations:600000,hash:'SHA-256'},raw,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+async function openAccount(user,password){
+ if(!crypto.subtle)throw Error('Open the HTTPS site in a modern browser.');
+ const key=legacy+':account:'+user;
+ const previous=localStorage.getItem(key);
+ if(signup&&user===owner)throw Error('That username is reserved. Use Log in.');
+ if(signup&&previous)throw Error('This username already exists in this browser. Log in instead.');
+ if(!signup&&!previous&&user!==owner)throw Error('No account here. Use your original browser or sign up.');
+ let token='';
+ if(user===owner){
+  submit.textContent='Connecting…';
+  let res;
+  try{res=await fetch(api+'/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:user,password}),signal:AbortSignal.timeout(100000)})}
+  catch{throw Error('Cannot reach the login service. Try again in a moment.')}
+  if(!res.ok)throw Error(res.status===401?'Incorrect username or password.':res.status===429?'Wait a minute before trying again.':'Login service unavailable. Try again shortly.');
+  const result=await res.json();if(result.ok!==true)throw Error('Login could not be verified.');
+  token=result.token||'';
+ }
+ const entry=previous?JSON.parse(previous):{salt:encode(bytes(16))};
+ const secret=await derive(password,entry.salt);
+ const params=iv=>({name:'AES-GCM',iv,additionalData:enc.encode(key)});
+ let snapshot='{}',latest=previous,queue=Promise.resolve(),dirty=0,failed=false;
+ if(previous){
+  try{snapshot=dec.decode(await crypto.subtle.decrypt(params(decode(entry.iv)),secret,decode(entry.data)))}
+  catch{throw Error('Incorrect password or inaccessible local data. Your entries were not changed.')}
+ }else if(user===owner){snapshot=localStorage.getItem(legacy)||'{}'}
+ JSON.parse(snapshot);
+ async function write(value){
+  const iv=bytes(12);
+  const data=encode(await crypto.subtle.encrypt(params(iv),secret,enc.encode(value)));
+  const serialized=JSON.stringify({salt:entry.salt,iv:encode(iv),data});
+  if(localStorage.getItem(key)!==latest)throw Error('This account changed in another tab. Reload before continuing.');
+  localStorage.setItem(key,serialized);latest=serialized;
+ }
+ if(!previous){
+  await write(snapshot);
+  if(user===owner&&localStorage.getItem(legacy)===snapshot&&localStorage.getItem(key)===latest)localStorage.removeItem(legacy);
+ }
+ const vault={user,token,read:()=>snapshot,save(value){
+  if(value===snapshot)return;
+  snapshot=value;dirty++;
+  queue=queue.then(()=>write(value)).then(()=>{failed=false}).catch(()=>{failed=true;el('saveWarning').textContent='Unsaved changes. Check storage or close other tabs.'}).finally(()=>{dirty--});
+ }};
+ form.reset();window.removeEventListener('hashchange',change);
+ history.replaceState(null,'',location.pathname);
+ el('access').remove();
+ const bar=document.createElement('div');bar.id='account';bar.className='system';
+ bar.innerHTML='<span id="saveWarning" role="alert"></span><span id="identity"></span><button type="button" id="leave">Log out</button>';
+ document.body.prepend(bar);el('identity').textContent=user;
+ window.addEventListener('beforeunload',e=>{if(dirty||failed){e.preventDefault();e.returnValue=''}});
+ window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+ el('leave').onclick=async e=>{
+  e.stopPropagation();await queue;
+  if(failed&&!window.confirm('Some changes could not be saved. Log out anyway?'))return;
+  failed=false;
+  if(token)fetch('/api/logout',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:'{}',keepalive:true}).catch(()=>{});
+  location.replace(location.pathname+'?login');
+ };
+ document.body.appendChild(el('workspace').content.cloneNode(true));
+ launch(vault);
+}
+form.onsubmit=async e=>{
+ e.preventDefault();if(pending)return;
+ const user=el('username').value.trim().toLowerCase();
+ msg.textContent='';
+ if(!/^[a-z0-9][a-z0-9_.-]{2,31}$/.test(user)){msg.textContent='Use 3–32 letters, numbers, dots, underscores or hyphens. Start with a letter or number.';return}
+ if(signup&&pass.value.length<12){msg.textContent='Use at least 12 characters.';return}
+ if(signup&&confirm.value!==pass.value){msg.textContent='The passwords do not match.';return}
+ pending=true;submit.disabled=true;submit.textContent='Opening…';
+ try{await openAccount(user,pass.value)}
+ catch(err){msg.textContent=err.name==='QuotaExceededError'?'Storage is full. Your existing records were not changed.':err.message;pass.value=confirm.value=''}
+ finally{pending=false;submit.disabled=false;submit.textContent=signup?'Create account':'Log in'}
+};
+})();
+
+</script></body></html>
