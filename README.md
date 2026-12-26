@@ -4,11 +4,13 @@
 
 THE SYSTEM is a personal dashboard for daily tasks, workouts, nutrition, health and finances. The calendar counts local dates from 1 January 2027. Before that date it shows a countdown. The day count then continues without a fixed end date.
 
-## Project diagrams
+## Screenshots
 
-| Daily quests | Training log | Mentor request |
+These captures show the local web app with a fresh browser profile.
+
+| Player status | Daily quests | Training |
 | --- | --- | --- |
-| ![Pick a task, Check it off, View status](docs/visuals/daily-quests.svg) | ![Exercise, Sets and reps, Workout history](docs/visuals/training-log.svg) | ![Select a role, Send question, /api/mentor](docs/visuals/mentor-request.svg) |
+| ![Player status and level](docs/screenshots/status.jpg) | ![Daily checklist](docs/screenshots/quests.jpg) | ![Workout settings and energy estimate](docs/screenshots/training.jpg) |
 
 ## Try a daily check-in
 
