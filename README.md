@@ -1,6 +1,6 @@
 # THE SYSTEM
 
-[Open THE SYSTEM](https://the-system-p9u0.onrender.com) · [Daymark on its own branch](https://github.com/pazhayattilAvin/THE-SYSTEM/tree/habit-wheel)
+[Open THE SYSTEM](https://the-system-p9u0.onrender.com) · [Daymark repository](https://github.com/pazhayattilAvin/Daymark)
 
 THE SYSTEM is a personal dashboard for daily tasks, workouts, nutrition, health and finances. The calendar counts local dates from 1 January 2027. Before that date it shows a countdown. The day count then continues without a fixed end date.
 
